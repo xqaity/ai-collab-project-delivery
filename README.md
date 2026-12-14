@@ -25,6 +25,7 @@
 
 ```
 ├── README.md
+├── LICENSE                     # MIT：可自由使用/修改/分发，保留版权声明
 ├── AGENTS.md                   # 拉下代码后先读：角色入口 + 接口接入说明（前后端怎么用）
 ├── 00-scope.md                 # 演示产物：范围 + 验收五样（P0/P1）
 ├── 00-acceptance.md            # 演示产物：验收单草案，执行栏留空（P1 定、P6 用）
@@ -121,4 +122,4 @@ python tools/mr_audit.py --base origin/main --title "spec: CX-01 一句话" --de
 
 - `references/case-example.md` 已脱敏：路径、人名、内网地址、分支名都是占位符；数字是示例值。
 - 两个脚本的默认值是通用占位，移植到具体项目必须按项目改。
-- 尚未指定开源许可证；在加 LICENSE 之前，默认保留所有权利。
+- 开源许可证：MIT（见 `LICENSE`）——可自由使用、修改、分发，需保留版权声明与许可声明。
